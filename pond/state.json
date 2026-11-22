@@ -1,13 +1,13 @@
 {
  "version": 3,
  "since": "2026-11-01",
- "updated": "2026-11-21",
+ "updated": "2026-11-22",
  "visits": {
-  "total": 128,
-  "raw": 128
+  "total": 130,
+  "raw": 130
  },
  "pellets": {
-  "total": 69,
+  "total": 70,
   "raw": 52
  },
  "waves": {
@@ -85,6 +85,12 @@
    "date": "2026-11-21",
    "visits": 128,
    "pellets": 69,
+   "waves": 6
+  },
+  {
+   "date": "2026-11-22",
+   "visits": 130,
+   "pellets": 70,
    "waves": 6
   }
  ],
