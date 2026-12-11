@@ -1,7 +1,7 @@
 {
  "version": 3,
  "since": "2026-11-01",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "visits": {
   "total": 136,
   "raw": 136
@@ -194,13 +194,19 @@
    "visits": 136,
    "pellets": 70,
    "waves": 6
+  },
+  {
+   "date": "2026-12-11",
+   "visits": 136,
+   "pellets": 70,
+   "waves": 6
   }
  ],
  "koi": {
   "count": 4,
   "pace": "resting",
   "streak": 4,
-  "week": 1,
+  "week": 0,
   "marks": 3
  },
  "roster": [
