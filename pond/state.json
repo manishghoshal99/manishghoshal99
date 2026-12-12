@@ -1,10 +1,10 @@
 {
  "version": 3,
  "since": "2026-11-01",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "visits": {
-  "total": 136,
-  "raw": 136
+  "total": 138,
+  "raw": 138
  },
  "pellets": {
   "total": 70,
@@ -198,6 +198,12 @@
   {
    "date": "2026-12-11",
    "visits": 136,
+   "pellets": 70,
+   "waves": 6
+  },
+  {
+   "date": "2026-12-12",
+   "visits": 138,
    "pellets": 70,
    "waves": 6
   }
