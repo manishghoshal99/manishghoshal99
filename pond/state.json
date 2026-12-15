@@ -1,10 +1,10 @@
 {
  "version": 3,
  "since": "2026-11-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "visits": {
-  "total": 140,
-  "raw": 140
+  "total": 141,
+  "raw": 141
  },
  "pellets": {
   "total": 70,
@@ -218,14 +218,20 @@
    "visits": 140,
    "pellets": 70,
    "waves": 6
+  },
+  {
+   "date": "2026-12-15",
+   "visits": 141,
+   "pellets": 70,
+   "waves": 6
   }
  ],
  "koi": {
   "count": 4,
-  "pace": "resting",
-  "streak": 4,
-  "week": 0,
-  "marks": 3
+  "pace": "cruising",
+  "streak": 1,
+  "week": 9,
+  "marks": 1
  },
  "roster": [
   {
