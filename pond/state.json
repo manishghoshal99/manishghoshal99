@@ -1,17 +1,17 @@
 {
  "version": 3,
  "since": "2026-11-01",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "visits": {
   "total": 154,
   "raw": 154
  },
  "pellets": {
-  "total": 83,
+  "total": 84,
   "raw": 52
  },
  "waves": {
-  "total": 7,
+  "total": 8,
   "raw": 3
  },
  "history": [
@@ -308,6 +308,12 @@
    "visits": 154,
    "pellets": 83,
    "waves": 7
+  },
+  {
+   "date": "2026-12-30",
+   "visits": 154,
+   "pellets": 84,
+   "waves": 8
   }
  ],
  "koi": {
