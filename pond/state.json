@@ -1,17 +1,17 @@
 {
  "version": 3,
  "since": "2026-11-01",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "visits": {
   "total": 154,
   "raw": 154
  },
  "pellets": {
-  "total": 84,
+  "total": 85,
   "raw": 52
  },
  "waves": {
-  "total": 8,
+  "total": 9,
   "raw": 3
  },
  "history": [
@@ -320,13 +320,19 @@
    "visits": 154,
    "pellets": 84,
    "waves": 8
+  },
+  {
+   "date": "2027-01-01",
+   "visits": 154,
+   "pellets": 85,
+   "waves": 9
   }
  ],
  "koi": {
   "count": 4,
   "pace": "resting",
   "streak": 2,
-  "week": 8,
+  "week": 1,
   "marks": 2
  },
  "roster": [
